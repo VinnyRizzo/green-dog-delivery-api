@@ -10,6 +10,18 @@ import org.springframework.stereotype.Component;
 
 @Component
 public class RepositoryTest implements ApplicationRunner {
+	
+	
+	private static final long ID_CLIENTE_FERNANDO = 11L;
+	private static final long ID_CLIENTE_ZE_PEQUENO = 22L;
+	
+	private static final long ID_ITEM1 = 100L;
+	private static final long ID_ITEM2 = 101L;
+	private static final long ID_ITEM3 = 102L;
+	
+	private static final long ID_PEDIDO1 = 1000L;
+	private static final long ID_PEDIDO2 = 1001L;
+	private static final long ID_PEDIDO3 = 1002L;
 
 	private static final Logger logger = LoggerFactory.getLogger(RepositoryTest.class);
 
