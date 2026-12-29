@@ -31,8 +31,20 @@ public class Cliente {
     
     @OneToMany(mappedBy = "cliente", fetch = FetchType.EAGER)
     private List<Pedido> pedidos;
+    
+    public void novoPedido(Pedido pedido) {
+    	
+    	
+    }
+    
 
     public Cliente() {
+    }
+    
+    public Cliente(Long id, String nome, String endereco) {
+    	this.id = id;
+    	this.nome = nome;
+    	this.endereco = endereco;
     }
 
     public Long getId() {

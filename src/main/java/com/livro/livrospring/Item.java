@@ -23,6 +23,15 @@ public class Item {
 	@NotNull
 	@Min(value=20, message ="O valor mínimo deve ser entre {value} reais")
 	private Double preco;
+	
+	public Item() {
+	}
+	
+	public Item(Long id, String nome, Double preco) {
+		this.id = id;
+		this.nome = nome;
+		this.preco = preco;
+	}
 
 	public Long getId() {
 		return id;

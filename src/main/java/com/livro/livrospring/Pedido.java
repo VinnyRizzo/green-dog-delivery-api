@@ -34,6 +34,16 @@ public class Pedido {
 	
 	@Min(1)
 	private Double valorTotal;
+	
+	public Pedido() {
+	}
+	
+	public Pedido(Long id, Cliente cliente, List itens, Double valorTotal) {
+		this.id = id;
+		this.cliente = cliente;
+		this.itens = itens;
+		this.valorTotal = valorTotal;
+	}
 
 	public Long getId() {
 		return id;
